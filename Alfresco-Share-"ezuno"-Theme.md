@@ -6,7 +6,7 @@ The Alfresco "ezuno" Theme is a paper-like theme with white background and borde
 
 ## Supported Alfresco Versions
 
-The themes works for:
+The theme works for:
 `Alfresco Share 5.x.`
 
 ## Build

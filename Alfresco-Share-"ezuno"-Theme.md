@@ -16,8 +16,8 @@ Use the standard Maven commands to build the Alfresco Module Package (AMP). e.g.
 
 ## Installation
 Install the AMP file to the Alfresco Share WAR by using the AMP deploy commands.
-1. Copy the AMP file to your `[alfresco]/amps_share` folder
-1. Execute the `apply_amps` command in the `[alfresco]/bin` folder
+* 1. Copy the AMP file to your `[alfresco]/amps_share` folder
+* 1. Execute the `apply_amps` command in the `[alfresco]/bin` folder
 
 [Alfresco AMP Install](http://docs.alfresco.com/5.0/tasks/amp-install.html)
 

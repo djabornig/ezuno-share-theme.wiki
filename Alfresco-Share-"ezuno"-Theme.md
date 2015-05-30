@@ -23,5 +23,19 @@ Install the AMP file to the Alfresco Share WAR by using the AMP deploy commands.
 
 Hope you like the Theme!
 
+## Screenshots
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-16-31.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-21-00.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-22-29.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-23-45.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-24-35.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-24-59.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-26-55.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-29-01.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-29-54.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-30-44.png)
+![](https://raw.githubusercontent.com/djabornig/ezuno-share-theme/master/ezuno-share-theme/src/site/screens/31-05-_2015_00-32-05.png)
+
+
 
 

@@ -12,7 +12,7 @@ The themes works for:
 ## Build
 
 The theme is built using the Alfreco Maven SDK. 
-Use the standard Maven command to build the Alfresco Module Package (AMP). e.g. `mvn package`
+Use the standard Maven commands to build the Alfresco Module Package (AMP). e.g. `mvn package`
 
 ## Installation
 Install the AMP file to the Alfresco Share WAR by using the AMP deploy commands.
